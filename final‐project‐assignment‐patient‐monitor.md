@@ -121,4 +121,4 @@ The Yocto recipes fetch both application repositories by pinned commit, so no ad
 # Schedule Page
 
 
-GitHub Project (grouped by sprint):  [https://github.com/users/MatheusOgata/projects/3/views/1?visibleFields=%5B%22Title%22%2C%22Assignees%22%2C%22Status%22%2C462725789%5D&groupedBy%5BcolumnId%5D=462725789] (Project-Schedule)
+GitHub Project (grouped by sprint): [Project-Schedule] (https://github.com/users/MatheusOgata/projects/3/views/1?visibleFields=%5B%22Title%22%2C%22Assignees%22%2C%22Status%22%2C462725789%5D&groupedBy%5BcolumnId%5D=462725789) 
